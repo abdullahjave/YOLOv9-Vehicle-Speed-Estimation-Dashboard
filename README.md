@@ -83,20 +83,16 @@ You can modify these parameters in the script:
 - **Counting lines**: Modify `entry_line` and `exit_line` positions
 - **Model selection**: Change `yolov9_weights` to use different model variants
 
-## 📊 Dashboard Features
 
-### Metrics Display
-- **FPS**: Real-time processing speed
-- **Vehicle Enter**: Count of vehicles entering the zone
-- **Vehicle Exit**: Count of vehicles exiting the zone  
-- **Average Speed**: Real-time speed calculation in km/h
+## 📊  Demo Image:
+<img width="1422" height="730" alt="image" src="https://github.com/user-attachments/assets/6febbcdf-3aa6-4a0d-bb3c-71cf84e2e1f1" />
 
-### Visual Elements
-- **Live Video**: Processed video with bounding boxes and tracking
-- **Speed Regions**: Highlighted areas for speed measurement
-- **Counting Lines**: Entry and exit detection lines
-- **Statistics Chart**: Vehicle type distribution (when working)
-- **Vehicle Statistics**: Breakdown by vehicle type with percentages
+## 📊  Demo Video :
+
+
+https://github.com/user-attachments/assets/deaa920b-66ab-4422-be18-2f4609f0efe9
+
+
 
 ## 🔧 Model Variants
 
