@@ -90,7 +90,10 @@ You can modify these parameters in the script:
 ## 📊  Demo Video :
 
 
-https://github.com/user-attachments/assets/deaa920b-66ab-4422-be18-2f4609f0efe9
+
+
+https://github.com/user-attachments/assets/b8ea1f0e-406e-4f2d-be59-e1959f5389ba
+
 
 
 
